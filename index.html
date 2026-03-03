@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Traffic AI - Shatadal Roy</title>
+    <link rel="stylesheet" href="trafic.css">
+</head>
+<body>
+
+<h1>🚦 Smart Traffic AI Control System</h1>
+<p class="subtitle">Developed by Shatadal Roy</p>
+
+<div class="intersection">
+
+    <div class="road north" id="road0"></div>
+    <div class="road south" id="road1"></div>
+    <div class="road east" id="road2"></div>
+    <div class="road west" id="road3"></div>
+
+</div>
+
+<div class="dashboard">
+    <button onclick="startSystem()">Start AI</button>
+    <button onclick="activateEmergency()">🚨 Emergency</button>
+    <button onclick="toggleAI()">AI Mode</button>
+</div>
+
+<div class="status">
+    Active Road: <span id="activeRoad">None</span>
+</div>
+
+<script src="trafic.js"></script>
+</body>
+</html>
